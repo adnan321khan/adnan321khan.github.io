@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://databaserecovery.github.io/sitemap.xml
+Sitemap: https://adnan321khan.github.io/radiator-worksheet/sitemap.txt
